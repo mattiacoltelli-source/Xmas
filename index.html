@@ -206,7 +206,7 @@ figcaption{margin:14px 4px 2px;color:var(--mist);font-size:15px;line-height:1.5;
   });
   var rb=document.getElementById('trst'),rt=0;
   rb.addEventListener('click',function(){
-    if(!rt){rb.textContent='Sicuro? Tocca ancora';rb.classList.add('ask');rt=setTimeout(function(){rb.textContent='↺ Azzera';rb.classList.remove('ask');rt=0},3000);return}
+    if(!rt){rb.textContent='Sicura? Tocca ancora';rb.classList.add('ask');rt=setTimeout(function(){rb.textContent='↺ Azzera';rb.classList.remove('ask');rt=0},3000);return}
     clearTimeout(rt);rt=0;rb.textContent='↺ Azzera';rb.classList.remove('ask');
     n=0;nEl.textContent=0;try{localStorage.removeItem('tort')}catch(e){}
     mEl.textContent='Il brodo è vuoto: riempilo di tortellini 😋';
