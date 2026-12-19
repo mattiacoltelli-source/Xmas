@@ -69,7 +69,7 @@ figcaption{margin:14px 4px 2px;color:var(--mist);font-size:15px;line-height:1.5;
 .broth{margin:0;padding:18px 14px 16px;background:linear-gradient(180deg,#143a30,#0f2c25);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 30px rgba(0,0,0,.35);text-align:center}
 .bowlbtn{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;border-radius:16px}
 .bowlbtn:focus-visible{outline:3px solid var(--yolk);outline-offset:4px}
-.bowlwrap{position:relative;width:min(80vw,330px);aspect-ratio:620/638;margin:6px auto 0}
+.bowlwrap{position:relative;width:min(80vw,330px);aspect-ratio:1/1;margin:6px auto 0}
 .bowlimg{display:block;width:100%;height:100%;object-fit:cover;border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.45);pointer-events:none}
 .tort{position:absolute;width:15%;height:auto;pointer-events:none;will-change:transform;filter:drop-shadow(0 3px 3px rgba(60,30,0,.4));-webkit-mask-image:linear-gradient(#000 72%,rgba(0,0,0,.35));mask-image:linear-gradient(#000 72%,rgba(0,0,0,.35))}
 .bob{animation:tb 2.6s ease-in-out infinite alternate}
@@ -126,11 +126,11 @@ figcaption{margin:14px 4px 2px;color:var(--mist);font-size:15px;line-height:1.5;
   <div class="broth">
     <button class="bowlbtn" id="bowl" type="button" aria-label="Tocca per far cadere un tortellino nel brodo">
       <div class="bowlwrap" id="bw">
-        <img class="bowlimg" src="img/bowl.jpg" alt="Tazza di brodo con i tortellini" width="620" height="638" decoding="async">
+        <img class="bowlimg" src="img/bowl.jpg" alt="Tazza di brodo con i tortellini" width="700" height="700" decoding="async">
       </div>
     </button>
-    <p class="cnt">Tortellini aggiunti: <b id="n">0</b></p>
-    <p class="msg" id="msg" aria-live="polite">Ce ne sono già 7. Aggiungine quanti ne vuoi 😋</p>
+    <p class="cnt"><b id="n">0</b> tortellini nel brodo</p>
+    <p class="msg" id="msg" aria-live="polite">Il brodo è vuoto: riempilo di tortellini 😋</p>
   </div>
 
 
@@ -189,14 +189,14 @@ figcaption{margin:14px 4px 2px;color:var(--mist);font-size:15px;line-height:1.5;
       };
     }
     floating.push(el);
-    if(floating.length>9){var o=floating.shift();o.animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=function(){o.remove()};if(reduce)o.remove()}
+    if(floating.length>14){var o=floating.shift();o.animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=function(){o.remove()};if(reduce)o.remove()}
   }
   btn.addEventListener('click',function(){
     n++;nEl.textContent=n;nEl.classList.remove('pop');void nEl.offsetWidth;nEl.classList.add('pop');
     try{localStorage.setItem('tort',n)}catch(e){}
     var hit=msgs.filter(function(x){return x[0]===n})[0];if(hit)mEl.textContent=hit[1];
     var a=Math.random()*6.283,rr=Math.sqrt(Math.random());
-    land(50+Math.cos(a)*rr*27,50+Math.sin(a)*rr*17,Math.round(Math.random()*360));
+    land(50+Math.cos(a)*rr*27,51+Math.sin(a)*rr*22,Math.round(Math.random()*360));
     if(navigator.vibrate)navigator.vibrate(8);
   });
 })();
