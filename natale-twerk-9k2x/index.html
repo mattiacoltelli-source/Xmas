@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3a0a5c">
+<meta name="robots" content="noindex,nofollow">
+<title>Buon Natale ✨🎄</title>
+<style>
+:root{--pink:#ff2fa8;--pink2:#ff8ad8;--purple:#3a0a5c;--purple2:#1c0430;--cyan:#38f0ff;--gold:#ffd23f;--lime:#9dff3a;--cream:#fff4fb}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--purple2);overflow-x:hidden}
+body{margin:0;color:var(--cream);font-family:'Chalkboard SE','Comic Sans MS','Comic Neue',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5;background:radial-gradient(120% 70% at 50% 0%,#6a1aa0 0%,var(--purple) 40%,var(--purple2) 100%) fixed;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px 36px;position:relative;z-index:2}
+.defs{position:absolute;width:0;height:0}
+/* ticker */
+.tick{margin:0 -18px;overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,var(--pink),#a02cff,var(--cyan));color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em;padding:7px 0;border-bottom:3px solid var(--gold)}
+.tick span{display:inline-block;padding-left:100%;animation:mq 18s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+/* titolo wordart */
+.hero{text-align:center;padding-top:22px}
+.word{font-family:Impact,'Arial Black','Haettenschweiler',sans-serif;font-style:italic;font-weight:900;font-size:clamp(44px,15vw,66px);line-height:.95;margin:0;text-transform:uppercase;color:#fff;-webkit-text-stroke:2px #7a0b63;paint-order:stroke fill;text-shadow:3px 3px 0 var(--pink),6px 6px 0 #a02cff,9px 9px 0 var(--cyan),12px 12px 18px rgba(0,0,0,.5);transform:rotate(-3deg);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:rotate(-3deg) scale(1.04)}}
+h1{font-family:Impact,'Arial Black',sans-serif;font-weight:900;font-size:clamp(22px,6.6vw,30px);line-height:1.15;margin:26px auto 22px;max-width:14em;text-wrap:balance;background:linear-gradient(90deg,var(--gold),var(--pink2),var(--cyan),var(--lime),var(--gold));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:flow 5s linear infinite;filter:drop-shadow(0 2px 0 rgba(0,0,0,.6))}
+@keyframes flow{to{background-position:200% 0}}
+/* cornice foto */
+.fr{position:relative;margin:0 auto;border-radius:18px;background:linear-gradient(135deg,var(--pink),var(--gold),var(--cyan),var(--pink));background-size:300% 300%;padding:6px;box-shadow:0 0 0 3px #fff,0 18px 40px rgba(0,0,0,.55),0 0 34px rgba(255,47,168,.55);animation:flow2 6s linear infinite}
+@keyframes flow2{50%{background-position:100% 100%}}
+.fr .in{position:relative;border-radius:13px;overflow:hidden;line-height:0}
+.fr img.p{display:block;width:100%;height:auto}
+.ov{position:absolute;pointer-events:none;overflow:visible}
+.hero .fr{width:min(86vw,360px)}
+.hero .fr .in{overflow:visible}
+.hero .fr .in img.p{border-radius:13px}
+/* stickers */
+.stk{position:absolute;display:grid;place-items:center;text-align:center;font-family:Impact,'Arial Black',sans-serif;font-weight:900;text-transform:uppercase;line-height:1;color:#3b0a2c;background:var(--gold);border-radius:50%;box-shadow:0 4px 0 #b8860b,0 8px 14px rgba(0,0,0,.5);border:3px dashed #fff}
+.stk.pk{background:var(--pink2);color:#4a003a;box-shadow:0 4px 0 #b3167a,0 8px 14px rgba(0,0,0,.5)}
+.stk.cy{background:var(--cyan);color:#003a44;box-shadow:0 4px 0 #0a8d9c,0 8px 14px rgba(0,0,0,.5)}
+.wig{animation:wig .5s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes wig{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.bob{animation:bob .6s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+.fl{animation:fl 1.1s ease-in-out infinite alternate;transform-origin:50% 60%}
+@keyframes fl{from{transform:scaleX(1) rotate(0)}to{transform:scaleX(.9) rotate(-4deg)}}
+.tw{position:absolute;font-size:26px;animation:tw 1.4s ease-in-out infinite;pointer-events:none}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+/* sezioni */
+.sect{display:inline-block;margin:44px 0 8px;font-family:Impact,'Arial Black',sans-serif;font-weight:900;font-size:26px;font-style:italic;text-transform:uppercase;color:#fff;background:var(--pink);padding:4px 14px 5px;transform:rotate(-2deg);box-shadow:5px 5px 0 var(--cyan);-webkit-text-stroke:1px #7a0b63;paint-order:stroke fill}
+.hint{margin:6px 0 14px;color:#ffc6f0;font-size:14px}
+.cert{margin:34px 0 0;padding:18px 16px 14px;background:linear-gradient(160deg,#fff7cf,#ffe28a);color:#3a1a00;border-radius:6px;border:4px double #b8860b;box-shadow:0 12px 30px rgba(0,0,0,.5);transform:rotate(1.2deg);position:relative}
+.cert h2{margin:0 0 2px;text-align:center;font-family:Impact,'Arial Black',sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.03em;color:#8a0a5a}
+.cert .sub{margin:0 0 12px;text-align:center;font-size:13px;color:#7a5a20}
+.row{display:grid;grid-template-columns:1fr 78px;gap:8px;align-items:center;margin:9px 0;font-size:14.5px;font-weight:700;line-height:1.25}
+.bar{height:14px;border-radius:8px;background:#fff;border:2px solid #8a0a5a;overflow:hidden}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--pink),var(--pink) 6px,var(--gold) 6px,var(--gold) 12px);border-radius:6px}
+.cert .sig{margin:14px 0 0;text-align:right;font-size:13px;font-style:italic;color:#7a5a20}
+/* galleria */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:8px 18px 18px;scroll-padding:0 18px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.ph{flex:0 0 78%;max-width:310px;scroll-snap-align:center;margin:0}
+.ph .fr{padding:5px;animation:none;background:linear-gradient(135deg,var(--pink),var(--cyan))}
+figcaption{margin:14px 4px 2px;color:#ffe2f7;font-size:15px;line-height:1.45;text-wrap:pretty}
+.ph:nth-child(even) .fr{transform:rotate(1.5deg)}
+.ph:nth-child(odd) .fr{transform:rotate(-1.5deg)}
+.dots{display:flex;justify-content:center;gap:7px;margin:2px 0 0}
+.dots i{width:8px;height:8px;border-radius:8px;background:#6a3a8c;transition:width .25s,background .25s}
+.dots i.on{width:24px;background:var(--gold)}
+/* filtri foto */
+.f1{filter:saturate(1.5) contrast(1.1) hue-rotate(-8deg)}
+.f2{filter:saturate(1.35) contrast(1.08)}
+.pad{padding-top:26%;background:linear-gradient(180deg,#7a1fd0,#ff2fa8)}
+.f3{filter:grayscale(1) contrast(1.15)}
+.tint{position:absolute;inset:0;mix-blend-mode:color;pointer-events:none}
+/* chiusura */
+.xmas{position:relative;margin:36px 0 0;padding:30px 18px 28px;text-align:center;background:repeating-linear-gradient(135deg,#d6153f 0 18px,#b30f33 18px 36px);border-radius:22px;border:4px solid #fff;box-shadow:0 0 0 4px var(--pink),0 16px 34px rgba(0,0,0,.5),0 0 40px rgba(255,47,168,.5)}
+.xmas .big{margin:4px 0 10px;font-family:Impact,'Arial Black',sans-serif;font-style:italic;font-weight:900;font-size:clamp(40px,13vw,58px);line-height:1;text-transform:uppercase;color:#fff;-webkit-text-stroke:2px #5c0620;paint-order:stroke fill;text-shadow:3px 3px 0 var(--gold),6px 6px 0 var(--pink)}
+.xmas p{margin:0 auto;max-width:26em;font-size:17px;line-height:1.5;color:#fff;text-wrap:balance;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.xmas .em{font-size:30px;letter-spacing:.2em;padding-left:.2em}
+.foot{text-align:center;color:#ffc6f0;font-size:14px;margin:24px 0 0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#fx{display:none}.tick span{padding-left:0}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ae6"/><stop offset=".55" stop-color="#b9a0ff"/><stop offset="1" stop-color="#7ff3ff"/></linearGradient>
+    <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff2a0"/><stop offset="1" stop-color="#f0a500"/></linearGradient>
+    <symbol id="elf" viewBox="0 0 200 220">
+      <path d="M12 188C48 112 86 52 146 22C164 13 182 26 172 40C132 60 122 124 190 188Z" fill="#17b355" stroke="#07612f" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M40 140C80 120 130 118 168 142L190 188H12Z" fill="#e0142f" opacity=".92"/>
+      <circle cx="70" cy="95" r="5" fill="#fff"/><circle cx="108" cy="70" r="4" fill="#fff"/><circle cx="92" cy="125" r="4" fill="#fff"/>
+      <circle cx="171" cy="30" r="15" fill="url(#gg)" stroke="#9a6400" stroke-width="3"/>
+      <rect x="2" y="178" width="196" height="38" rx="19" fill="#fff" stroke="#e8d9ee" stroke-width="3"/>
+    </symbol>
+    <symbol id="santa" viewBox="0 0 200 190">
+      <path d="M16 148C20 70 70 18 134 22C170 26 186 62 178 98C174 118 184 134 190 148Z" fill="#e8102e" stroke="#7d0618" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M40 60C60 40 90 30 120 30" fill="none" stroke="#ff6b82" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+      <circle cx="176" cy="108" r="19" fill="#fff" stroke="#e8d9ee" stroke-width="3"/>
+      <rect x="2" y="136" width="196" height="46" rx="23" fill="#fff" stroke="#e8d9ee" stroke-width="3"/>
+    </symbol>
+    <symbol id="antl" viewBox="0 0 300 170">
+      <g fill="none" stroke="#8a5428" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M120 165C112 125 92 92 78 44"/><path d="M104 118C84 110 60 104 40 80"/><path d="M92 84C74 76 62 64 56 46"/><path d="M100 128C128 108 140 98 140 84"/>
+        <path d="M180 165C188 125 208 92 222 44"/><path d="M196 118C216 110 240 104 260 80"/><path d="M208 84C226 76 238 64 244 46"/><path d="M200 128C172 108 160 98 160 84"/>
+      </g>
+      <path d="M96 168C130 150 170 150 204 168" fill="none" stroke="#ff2fa8" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="78" cy="40" r="7" fill="#ffd23f"/><circle cx="222" cy="40" r="7" fill="#ffd23f"/>
+    </symbol>
+    <symbol id="crown" viewBox="0 0 200 120">
+      <path d="M16 106L8 30L58 66L100 12L142 66L192 30L184 106Z" fill="url(#gg)" stroke="#9a6400" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="8" cy="28" r="9" fill="#ff2fa8"/><circle cx="100" cy="12" r="10" fill="#38f0ff"/><circle cx="192" cy="28" r="9" fill="#ff2fa8"/>
+      <circle cx="56" cy="88" r="8" fill="#e8102e"/><circle cx="100" cy="88" r="8" fill="#38f0ff"/><circle cx="144" cy="88" r="8" fill="#e8102e"/>
+    </symbol>
+    <symbol id="wing" viewBox="0 0 170 220">
+      <path d="M164 110C132 20 34 -8 8 34C-6 66 64 104 164 118Z" fill="url(#gw)" stroke="#fff" stroke-width="4" opacity=".88"/>
+      <path d="M164 124C98 128 34 150 42 192C58 222 128 186 164 134Z" fill="url(#gw)" stroke="#fff" stroke-width="4" opacity=".88"/>
+      <g stroke="#fff" stroke-width="2" opacity=".7" fill="none"><path d="M160 112C110 80 60 50 24 38"/><path d="M160 114C100 100 50 92 14 70"/><path d="M160 130C110 140 70 160 48 188"/></g>
+      <circle cx="60" cy="58" r="4" fill="#fff"/><circle cx="96" cy="84" r="3" fill="#fff"/><circle cx="70" cy="165" r="3" fill="#fff"/>
+    </symbol>
+    <symbol id="wand" viewBox="0 0 120 120">
+      <line x1="14" y1="108" x2="76" y2="46" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <line x1="14" y1="108" x2="76" y2="46" stroke="#ff2fa8" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+      <path d="M88 8l7 16 17 2-13 12 4 17-15-9-15 9 4-17-13-12 17-2z" fill="url(#gg)" stroke="#9a6400" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main class="wrap">
+  <div class="tick" aria-hidden="true"><span>🎄 NATALE TWERK EDITION 🍑 SCUOTI TU, SCUOTE BABBO NATALE, SCUOTE L'ALBERO 🎅 ✨ BOLOGNA TREMA ✨ 🦌 LE RENNE HANNO CHIESTO IL CORSO 🎁</span></div>
+
+  <section class="hero">
+    <p class="word">Buon<br>Natale!</p>
+    <h1>La twerkatrice più sexy di Bologna ✨</h1>
+
+    <div class="fr">
+      <div class="in">
+        <img class="p" src="a.jpg" alt="Sorridente sotto un albero in fiore" width="800" height="1000" style="aspect-ratio:4/5;object-fit:cover">
+        <svg class="ov fl" viewBox="0 0 170 220" style="left:-14%;top:34%;width:42%"><use href="#wing" width="170" height="220"/></svg>
+        <svg class="ov fl" viewBox="0 0 170 220" style="right:-14%;top:34%;width:42%;transform:scaleX(-1)"><use href="#wing" width="170" height="220"/></svg>
+        <svg class="ov wig" viewBox="0 0 200 220" style="left:29%;top:3%;width:46%"><use href="#elf" width="200" height="220"/></svg>
+        <svg class="ov bob" viewBox="0 0 120 120" style="left:45%;top:67%;width:30%"><use href="#wand" width="120" height="120"/></svg>
+        <span class="tw" style="left:6%;top:16%">✨</span><span class="tw" style="right:8%;top:30%;animation-delay:.5s">⭐</span><span class="tw" style="left:12%;top:78%;animation-delay:.9s">✨</span><span class="tw" style="right:22%;top:12%;animation-delay:.3s">💖</span>
+        <span class="stk pk wig" style="right:-3%;top:-1%;width:21%;aspect-ratio:1;font-size:clamp(11px,3.4vw,15px);transform:rotate(12deg)">Twerk<br>Queen<br>👑</span>
+        <span class="stk cy bob" style="right:0;bottom:1%;width:17%;aspect-ratio:1;font-size:clamp(20px,6vw,28px)">🍑</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="cert">
+    <h2>Certificato Ufficiale</h2>
+    <p class="sub">Fata · Elfa · Renna · Insegnante di twerk (a tempo pieno)</p>
+    <div class="row"><span>Glitter in circolo</span><div class="bar"><i style="width:100%"></i></div></div>
+    <div class="row"><span>Squat al giorno: troppi, ha perso il conto</span><div class="bar"><i style="width:96%"></i></div></div>
+    <div class="row"><span>Rischio che Babbo Natale chieda lezioni private</span><div class="bar"><i style="width:88%"></i></div></div>
+    <div class="row"><span>Voglia di fare la cena della vigilia (il divano ha già deciso)</span><div class="bar"><i style="width:12%"></i></div></div>
+    <p class="sig">— il Polo Nord, firmato con il glitter 🧝‍♀️</p>
+  </div>
+
+  <h3 class="sect">Le mutazioni 🧚‍♀️</h3>
+  <p class="hint">Scorri di lato · ogni foto è una nuova forma</p>
+  <div class="gal" id="gal">
+
+    <figure class="ph"><div class="fr"><div class="in">
+      <img class="p f1" src="a.jpg" alt="Versione elfa" width="800" height="1000" style="aspect-ratio:4/5;object-fit:cover">
+      <svg class="ov wig" viewBox="0 0 200 220" style="left:29%;top:4%;width:46%"><use href="#elf" width="200" height="220"/></svg>
+      <span class="tw" style="left:8%;top:20%">✨</span><span class="tw" style="right:10%;top:44%;animation-delay:.6s">✨</span>
+      <span class="stk cy bob" style="right:1%;bottom:1%;width:15%;aspect-ratio:1;font-size:20px">🍑</span>
+      <span class="stk wig" style="right:2%;top:2%;width:22%;aspect-ratio:1;font-size:clamp(10px,3vw,13px)">Elfa<br>Doc</span>
+    </div></div><figcaption>Elfa di Babbo Natale, reparto movimento. I regali li consegna col bacino. 🧝‍♀️</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in">
+      <img class="p f2" src="b.jpg" alt="Versione renna" width="800" height="800" style="aspect-ratio:1/1;object-fit:cover">
+      <svg class="ov bob" viewBox="0 0 300 170" style="left:20%;top:-5%;width:56%"><use href="#antl" width="300" height="170"/></svg>
+      <span class="stk pk bob" style="right:2%;top:3%;width:22%;aspect-ratio:1;font-size:clamp(10px,3vw,13px)">Renna<br>Rudolfa</span>
+      <span class="tw" style="left:6%;top:30%">🎄</span>
+    </div></div><figcaption>Rudolfa: la renna che non guida la slitta ma balla sopra. ❤️🦌</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in">
+      <img class="p f1" src="a.jpg" alt="Versione Babba Natale" width="800" height="1000" style="aspect-ratio:4/5;object-fit:cover">
+      <svg class="ov wig" viewBox="0 0 200 190" style="left:28%;top:5%;width:48%"><use href="#santa" width="200" height="190"/></svg>
+      <span class="stk cy bob" style="right:2%;top:2%;width:23%;aspect-ratio:1;font-size:clamp(10px,3vw,13px)">Babba<br>Natale</span>
+      <span class="stk pk bob" style="right:1%;bottom:1%;width:15%;aspect-ratio:1;font-size:20px">🎁</span><span class="tw" style="left:9%;top:60%">🎁</span><span class="tw" style="right:12%;top:70%;animation-delay:.7s">🎁</span>
+    </div></div><figcaption>Babba Natale. Il sacco dei regali? Lo scuote finché cade tutto. 🎅</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in">
+      <img class="p f2" src="b.jpg" alt="Versione miss" width="800" height="800" style="aspect-ratio:1/1;object-fit:cover">
+      <svg class="ov wig" viewBox="0 0 200 120" style="left:27%;top:-6%;width:40%"><use href="#crown" width="200" height="120"/></svg>
+      <span class="stk wig" style="right:1%;top:2%;width:26%;aspect-ratio:1;font-size:clamp(9px,2.7vw,12px)">Miss<br>Twerk<br>2025</span>
+      <span class="tw" style="left:8%;top:58%">👑</span>
+    </div></div><figcaption>Miss Twerk Natale. Treccia tagliata: meno resistenza all'aria, più giri di bacino. 💅</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in">
+      <img class="p f3" src="a.jpg" alt="Versione disco" width="800" height="1000" style="aspect-ratio:4/5;object-fit:cover">
+      <span class="tint" style="background:linear-gradient(160deg,#ff2fa8,#38f0ff)"></span>
+      <span class="stk cy bob" style="right:1%;bottom:1%;width:15%;aspect-ratio:1;font-size:20px">🪩</span>
+      <svg class="ov wig" viewBox="0 0 200 220" style="left:29%;top:4%;width:46%"><use href="#elf" width="200" height="220"/></svg>
+      <span class="tw" style="left:6%;top:10%;font-size:34px">🪩</span><span class="tw" style="right:8%;top:50%;animation-delay:.4s;font-size:34px">🪩</span>
+      <span class="stk pk bob" style="right:2%;top:2%;width:23%;aspect-ratio:1;font-size:clamp(9px,2.8vw,12px)">Disco<br>Natale</span>
+    </div></div><figcaption>Elfa in modalità discoteca. Il pavimento del Polo Nord è già in garanzia. 🪩</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in pad">
+      <img class="p f2" src="c.jpg" alt="Versione fata madrina" width="660" height="830" style="aspect-ratio:660/830;object-fit:cover">
+      <svg class="ov wig" viewBox="0 0 200 190" style="left:60%;top:3%;width:34%"><use href="#santa" width="200" height="190"/></svg>
+      <svg class="ov bob" viewBox="0 0 120 120" style="left:2%;top:58%;width:30%"><use href="#wand" width="120" height="120"/></svg>
+      <span class="stk wig" style="left:3%;top:3%;width:26%;aspect-ratio:1;font-size:clamp(9px,2.7vw,12px);transform:rotate(-10deg)">Fata<br>Madrina</span>
+      <span class="stk pk bob" style="right:1%;bottom:1%;width:22%;aspect-ratio:1;font-size:clamp(9px,2.8vw,12px)">Matrimonio<br>edition</span>
+      <span class="tw" style="left:40%;top:52%">✨</span><span class="tw" style="left:8%;top:40%;animation-delay:.5s">⭐</span>
+    </div></div><figcaption>Fata Madrina del Twerk: bacchetta in una mano, bacino nell'altra. Esaudisce solo desideri a tempo di musica. 🧚‍♀️</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in pad">
+      <img class="p f1" src="d.jpg" alt="Versione elfa selfie" width="420" height="610" style="aspect-ratio:420/610;object-fit:cover">
+      <svg class="ov wig" viewBox="0 0 200 220" style="left:26%;top:-1%;width:56%"><use href="#elf" width="200" height="220"/></svg>
+      <span class="stk cy bob" style="right:2%;top:2%;width:24%;aspect-ratio:1;font-size:clamp(9px,2.8vw,12px)">Elfa<br>Selfie</span>
+      <span class="tw" style="left:8%;top:30%">✨</span><span class="tw" style="right:6%;top:60%;animation-delay:.6s">💖</span>
+    </div></div><figcaption>Elfa in pausa glitter. Turno di notte al Polo Nord Bolognese. 🌙</figcaption></figure>
+
+
+    <figure class="ph"><div class="fr"><div class="in pad">
+      <img class="p f2" src="e.jpg" alt="Versione elfa a cena" width="533" height="627" style="aspect-ratio:533/627;object-fit:cover">
+      <svg class="ov wig" viewBox="0 0 200 190" style="left:24%;top:-1%;width:50%"><use href="#santa" width="200" height="190"/></svg>
+      <span class="stk pk bob" style="right:2%;top:2%;width:24%;aspect-ratio:1;font-size:clamp(9px,2.8vw,12px)">Dieta<br>dal 7/1</span>
+      <span class="tw" style="left:6%;top:30%">🍟</span><span class="tw" style="right:8%;top:64%;animation-delay:.6s">🥂</span>
+    </div></div><figcaption>Spensieratezza e patatine: la dieta dell'Elfa comincia il 7 gennaio. Il twerk smaltisce tutto, giuro. 🍟</figcaption></figure>
+
+    <figure class="ph"><div class="fr"><div class="in pad">
+      <img class="p f1" src="f.jpg" alt="Versione fata rosa" width="688" height="1257" style="aspect-ratio:688/1257;object-fit:cover">
+      <svg class="ov fl" viewBox="0 0 170 220" style="left:-12%;top:28%;width:40%"><use href="#wing" width="170" height="220"/></svg>
+      <svg class="ov fl" viewBox="0 0 170 220" style="right:-12%;top:28%;width:40%;transform:scaleX(-1)"><use href="#wing" width="170" height="220"/></svg>
+      <svg class="ov wig" viewBox="0 0 200 120" style="left:31%;top:2%;width:36%"><use href="#crown" width="200" height="120"/></svg>
+      <svg class="ov bob" viewBox="0 0 120 120" style="left:50%;top:56%;width:28%"><use href="#wand" width="120" height="120"/></svg>
+      <span class="stk wig" style="right:1%;top:1%;width:24%;aspect-ratio:1;font-size:clamp(9px,2.8vw,12px);transform:rotate(10deg)">Fata<br>Rosa<br>Confetto</span>
+      <span class="tw" style="left:6%;top:12%">✨</span><span class="tw" style="right:6%;top:50%;animation-delay:.5s">💖</span>
+    </div></div><figcaption>Fata Rosa Confetto, con tanto di braccialetti dell'amicizia. Sorvola Bologna a colpi di bacino. 🧚‍♀️</figcaption></figure>
+  </div>
+  <div class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <section class="xmas">
+    <div class="em" aria-hidden="true">🎄🍑🎁</div>
+    <p class="big">Buon Natale!</p>
+    <p>Da chi ti ha già vista scuotere più dell'albero di Natale. Che sotto l'albero trovi tanta musica, zero crampi ai glutei e almeno un panettone da smaltire a ritmo di twerk. Auguri, regina di Bologna! 👑✨</p>
+  </section>
+  <p class="foot">Fatto con amore (e troppo glitter) 💖</p>
+</main>
+
+<script>
+(function(){
+  var g=document.getElementById('gal'),ds=document.querySelectorAll('#dots i');
+  function dot(){var c=g.children,w=c[0].offsetWidth+16,i=Math.max(0,Math.min(c.length-1,Math.round(g.scrollLeft/w)));
+    if(g.scrollLeft+g.clientWidth>=g.scrollWidth-4)i=c.length-1;
+    ds.forEach(function(d,k){d.classList.toggle('on',k===i)})}
+  g.addEventListener('scroll',dot,{passive:true});dot();
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var c=document.getElementById('fx'),x=c.getContext('2d'),W,H,F=[],N=26,cols=['#ff8ad8','#ffd23f','#38f0ff','#ffffff','#9dff3a'];
+  function rs(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
+  rs();addEventListener('resize',rs);
+  for(var i=0;i<N;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:1.5+Math.random()*2.6,v:.4+Math.random()*.9,p:Math.random()*6,c:cols[i%cols.length]});
+  var last=0;
+  function tick(t){requestAnimationFrame(tick);if(document.hidden||t-last<33)return;last=t;
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<N;i++){var f=F[i];f.y+=f.v;f.p+=.03;f.x+=Math.sin(f.p)*.5;if(f.y>H+6){f.y=-6;f.x=Math.random()*W}
+      x.globalAlpha=.55+.45*Math.abs(Math.sin(f.p*2));x.fillStyle=f.c;x.fillRect(f.x-f.r,f.y-f.r,f.r*2,f.r*2)}
+    x.globalAlpha=1}
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
