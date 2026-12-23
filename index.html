@@ -130,14 +130,6 @@ html.nogift #gift{display:none}
 @keyframes gtw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
 #conf{position:fixed;inset:0;width:100%;height:100%;z-index:60;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.g-stage,.g-stage:before,.g-hint,.g-ctr,.g-top{animation:none}#gift.s2 .g-rays{animation:none}}
-/* lettera */
-.letter{position:relative;margin:14px 0 0;padding:22px 20px 20px;background:linear-gradient(180deg,#f8efd8,#efe2bf);color:#3b2a14;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.4);transform:rotate(-.7deg)}
-.letter:before{content:"";position:absolute;inset:7px;border:1px dashed rgba(124,42,30,.35);border-radius:3px;pointer-events:none}
-.letter p{margin:0 0 .8em;font-size:17px;line-height:1.6;text-wrap:pretty}
-.letter .lt{font-family:Georgia,'Times New Roman',serif;font-style:italic}
-.letter .lt .rest{visibility:hidden}
-.letter .sig{margin:.4em 0 0;text-align:right;font-family:Georgia,serif;font-style:italic;color:var(--brick-d)}
-.letter .cur{display:inline-block;width:2px;height:1em;margin-left:1px;vertical-align:-.12em;background:var(--brick);animation:gblink .8s steps(2) infinite}
 </style>
 </head>
 <body>
@@ -181,12 +173,6 @@ html.nogift #gift{display:none}
       <span class="seal" aria-hidden="true">Tortellina<br>DOC</span>
     </div>
   </section>
-
-  <h3 class="sect">Una letterina per te 💌</h3>
-  <div class="letter" id="ltr">
-    <p class="lt" id="lt" data-t="Cara Pagliaccina,&#10;ti scrivo una letterina (versione moderna: arriva col telefono).&#10;Grazie per le risate, per l'allegria che porti ovunque e per non prendere mai niente troppo sul serio, nemmeno il dritto.&#10;Ti auguro un Natale pieno di brodo caldo, tortellini a volontà e persone che ti vogliono bene.&#10;Buon Natale, Pagliaccina! 🎄"></p>
-    <p class="sig">— il tuo finto coach</p>
-  </div>
 
   <h3 class="sect">Prove fotografiche 📸</h3>
   <p class="hint">Scorri di lato per vederle tutte</p>
@@ -286,18 +272,6 @@ html.nogift #gift{display:none}
 <script>
 (function(){
   var de=document.documentElement,g=document.getElementById('gift'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  function typer(){
-    var el=document.getElementById('lt');if(!el)return;
-    var full=el.getAttribute('data-t'),ty=document.createElement('span'),rs=document.createElement('span'),cu=document.createElement('i');
-    rs.className='rest';cu.className='cur';el.style.whiteSpace='pre-line';el.appendChild(ty);el.appendChild(cu);el.appendChild(rs);rs.textContent=full;
-    var i=0,started=0;
-    function step(){i++;ty.textContent=full.slice(0,i);rs.textContent=full.slice(i);if(i<full.length)setTimeout(step,/[.,!?]\s?$/.test(full.slice(0,i))?110:20);else cu.remove()}
-    function go(){if(started)return;started=1;if(reduce){ty.textContent=full;rs.textContent='';cu.remove();return}step()}
-    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting&&!de.classList.contains('lock')){io.disconnect();go()}},{threshold:.6});
-      var chk=setInterval(function(){if(!de.classList.contains('lock')){clearInterval(chk);io.observe(document.getElementById('ltr'))}},200)}
-    else go();
-  }
-  typer();
   if(!g||de.classList.contains('nogift'))return;
   var btn=document.getElementById('gbtn'),st=document.getElementById('gst'),busy=0,ac=null;
   new Image().src='img/pk_open.webp';
